@@ -49,7 +49,7 @@ write memory
 ### 4. Verificação dos enlaces
 Após a ativação das interfaces no `Router0`, todos os indicadores de ligação ficam verdes, confirmando que os links estão operacionais.
 
-![Tudo funcionando](image_57743d.png)
+![Tudo funcionando](lab002-Tudo_funcionando.png)
 
 ## Testes de Conectividade
 
