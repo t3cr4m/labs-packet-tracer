@@ -21,7 +21,7 @@ Disposição inicial dos dispositivos na área de trabalho (`PC0`, `Switch0`, `R
 ### 2. Configuração IP dos hosts
 Definição de endereço IPv4 estático, máscara `255.255.255.0` e *Default Gateway* apontando para o endereço da interface do `Router0` em cada sub-rede.
 
-![Config PC0](lab002-ConfigPC0.png)
+![Config PC0](lab002-Config_PC0.png)
 
 ![Config PC1](image_5777bc.png)
 
