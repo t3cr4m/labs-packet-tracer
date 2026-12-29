@@ -72,3 +72,7 @@ Validação do tráfego no sentido inverso, com 4/4 pacotes recebidos (`0% loss`
 * Papel do **Default Gateway** para encaminhar tráfego destinado a redes fora da sub-rede local.
 * Ativação administrativa de interfaces (`no shutdown`) em roteadores Cisco para subir o estado físico e de protocolo (`up/up`).
 * Comportamento inicial do **ARP** no primeiro `ping` entre hosts de redes distintas.
+
+## Arquivo da Simulação
+- [lab002-roteamento-entre-lans.pkt](lab002-roteamento-entre-lans.pkt)
+
