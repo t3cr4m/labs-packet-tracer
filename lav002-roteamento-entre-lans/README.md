@@ -42,7 +42,7 @@ interface GigabitEthernet0/1
 write memory
 ```
 
-![Config do Router](lab002-Config_Router.jpg)
+![Config do Router](lab002-Config_Router.png)
 
 > **Nota da CLI:** O primeiro `write memory` foi executado corretamente no modo privilegiado (`Router#`). A segunda tentativa dentro do modo de configuração global (`Router(config)#`) retornou `% Invalid input detected at '^' marker`, pois esse comando deve ser executado no modo privilegiado.
 
