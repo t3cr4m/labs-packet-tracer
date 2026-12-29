@@ -61,12 +61,12 @@ Após a ativação das interfaces no `Router0`, todos os indicadores de ligaçã
 ### Teste 2 — PC0 para o PC1 (`192.168.20.10`)
 `ping` entre redes distintas encaminhado pelo `Router0`. O primeiro pacote apresentou *Request timed out* (`25% loss` no primeiro ciclo), comportamento normal devido à resolução ARP inicial; nas execuções seguintes o retorno ocorre sem perdas.
 
-![Teste 2](lab002-Teste2.jpg)
+![Teste 2](lab002-Teste2.png)
 
 ### Teste 3 — PC1 para o PC0 (`192.168.10.10`)
 Validação do tráfego no sentido inverso, com 4/4 pacotes recebidos (`0% loss` e `TTL=127`), confirmando conectividade bidirecional entre as duas LANs.
 
-![Teste inverso PC1 para PC0](lab002-Teste_inverso_PC1xPC2.png)
+![Teste inverso PC1 para PC0](lab002-Teste_inverso_PC1xPC0.png)
 
 ## Conceitos Consolidados
 * Papel do **Default Gateway** para encaminhar tráfego destinado a redes fora da sub-rede local.
