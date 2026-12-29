@@ -16,12 +16,12 @@ Configuração de roteamento entre duas redes locais distintas (`192.168.10.0/24
 ### 1. Posicionamento dos equipamentos
 Disposição inicial dos dispositivos na área de trabalho (`PC0`, `Switch0`, `Router0`, `Switch1` e `PC1`).
 
-![Equipamentos](image_577b83.png)
+![Equipamentos](lab002-Equipamentos.png)
 
 ### 2. Configuração IP dos hosts
 Definição de endereço IPv4 estático, máscara `255.255.255.0` e *Default Gateway* apontando para o endereço da interface do `Router0` em cada sub-rede.
 
-![Config PC0](image_577800.png)
+![Config PC0](lab002-ConfigPC0.png)
 
 ![Config PC1](image_5777bc.png)
 
